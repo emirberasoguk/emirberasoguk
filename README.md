@@ -84,16 +84,33 @@
 <pre><code>
 ╭─[ LIVE_TELEMETRY // GITHUB_METRICS ]─────────────────────────────────────────╮
 │                                                                              │
-│ FETCHING REMOTE METRICS ... [OK]                                             │
+│ LOCAL CARDS // refreshed daily by GitHub Actions ... [OK]                    │
 │                                                                              │
 ╰──────────────────────────────────────────────────────────────────────────────╯
 </code></pre>
 
 <div align="center">
-  <a href="https://github.com/emirberasoguk">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=emirberasoguk&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirberasoguk&layout=compact&theme=tokyonight" />
-  </a>
+
+<!-- Cards regenerated daily by .github/workflows/summary-cards.yml (no live third-party endpoint). -->
+<img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+<br/>
+<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repository" />
+<img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit" />
+<br/>
+<img src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
+
+</div>
+
+<div align="center">
+
+<!-- Snake regenerated daily by .github/workflows/snake.yml, stored on the output branch. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emirberasoguk/emirberasoguk/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/emirberasoguk/emirberasoguk/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/emirberasoguk/emirberasoguk/output/github-snake.svg" />
+</picture>
+
 </div>
 
 <div align="center">
