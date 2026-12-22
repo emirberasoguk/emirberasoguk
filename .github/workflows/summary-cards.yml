@@ -1,0 +1,27 @@
+# Regenerates the profile summary cards (tokyonight theme) into
+# profile-summary-card-output/ on main, which the README reads.
+name: summary-cards
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: vn7n24fzkq/github-profile-summary-cards@b3a5e6338c3e18d17c57d7e5e14748681ae433b0 # release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          THEME: tokyonight
+          TIME_ZONE: Europe/Istanbul
