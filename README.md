@@ -8,13 +8,11 @@
 │      ███████╗██║ ╚═╝ ██║██║██║  ██║    ██████╔╝███████╗██║  ██║██║  ██║      │
 │      ╚══════╝╚═╝     ╚═╝╚═╝╚═╝  ╚═╝    ╚═════╝ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝      │
 │                                                                              │
-├─[ TELEMETRY ]────────────────────────────────────────────────────────────────┤
-│ OPERATOR : Emir Bera Soğuk (emir@opensuse)                                   │
-│ ROLE     : Software Engineer & Security Researcher                           │
+├─[ ABOUT ]────────────────────────────────────────────────────────────────────┤
+│ NAME     : Emir Bera Soğuk                                                   │
+│ ROLE     : Software Engineer                                                 │
 │ AFFIL    : KOUBK (Kocaeli Uni. CS Club) Vice President                       │
-│ CORE     : Low-Level C | Linux Internals | Algorithmic Engines               │
-│ STATUS   : ONLINE [████████████████████████████████] 100%                    │
-│ INTEGRTY : VERIFIED [OK] | SYSTEM_READY: TRUE                                │
+│ FOCUS    : Rust, C and Linux tools                                           │
 ╰──────────────────────────────────────────────────────────────────────────────╯
 </code></pre>
 
@@ -73,12 +71,8 @@
 
 <!-- Cards regenerated daily by .github/workflows/summary-cards.yml (no live third-party endpoint). -->
 <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
-<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
 <br/>
-<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repository" />
 <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit" />
-<br/>
-<img src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
 
 </div>
 
