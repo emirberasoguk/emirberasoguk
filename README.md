@@ -10,7 +10,7 @@
 │                                                                              │
 ├─[ ABOUT ]────────────────────────────────────────────────────────────────────┤
 │ NAME     : Emir Bera Soğuk                                                   │
-│ ROLE     : Software Engineer                                                 │
+│ ROLE     : Computer Engineering Student                                      │
 │ AFFIL    : KOUBK (Kocaeli Uni. CS Club) Vice President                       │
 │ FOCUS    : Rust, C and Linux tools                                           │
 ╰──────────────────────────────────────────────────────────────────────────────╯
