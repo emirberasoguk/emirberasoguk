@@ -69,26 +69,6 @@
 ╰──────────────────────────────────────────────────────────────────────────────╯
 </code></pre>
 
-<pre><code>
-╭─[ TECHNICAL_ARSENAL // CAPABILITIES ]────────────────────────────────────────╮
-│                                                                              │
-│ CORE SYSTEMS   [████████████████████]  C / Linux POSIX / Bash / Zsh          │
-│ HIGH LEVEL     [████████████████░░░░]  Python / C# (.NET 10) / Java / SQLite │
-│ CYBER SECURITY [██████████████████░░]  Red Team / Ghidra / Wireshark / OSINT │
-│ ALGORITHMIC    [███████████████████░]  RANSAC / Huffman / Graphs / BCNF      │
-│ DEV ENVIRONMENT[████████████████████]  openSUSE / Neovim / Git / GDB / GCC   │
-│                                                                              │
-╰──────────────────────────────────────────────────────────────────────────────╯
-</code></pre>
-
-<pre><code>
-╭─[ LIVE_TELEMETRY // GITHUB_METRICS ]─────────────────────────────────────────╮
-│                                                                              │
-│ LOCAL CARDS // refreshed daily by GitHub Actions ... [OK]                    │
-│                                                                              │
-╰──────────────────────────────────────────────────────────────────────────────╯
-</code></pre>
-
 <div align="center">
 
 <!-- Cards regenerated daily by .github/workflows/summary-cards.yml (no live third-party endpoint). -->
